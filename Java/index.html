@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test de Competencias Ciudadanas</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 20px; background-color: #f0f4f8; }
+        .container { max-width: 700px; margin: auto; background: white; padding: 25px; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+        h1 { color: #007bff; text-align: center; margin-bottom: 20px; }
+        .question-box { background-color: #e9f7ff; border: 1px solid #cce5ff; padding: 15px; margin-bottom: 15px; border-radius: 8px; }
+        .question-box label { display: block; margin: 8px 0; cursor: pointer; }
+        .btn-principal { background-color: #28a745; color: white; padding: 10px 15px; border: none; border-radius: 5px; cursor: pointer; font-size: 16px; margin-top: 20px; width: 100%; }
+        .btn-principal:hover:not(:disabled) { background-color: #1e7e34; }
+        .btn-principal:disabled { background-color: #a0a0a0; cursor: not-allowed; }
+        #resultado { margin-top: 30px; padding: 20px; border-radius: 8px; font-size: 1.1em; }
+        .alta { background-color: #d4edda; color: #155724; }
+        .media { background-color: #fff3cd; color: #856404; }
+        .baja { background-color: #f8d7da; color: #721c24; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Test de Competencias Ciudadanas 🕊️</h1>
+    <p>Selecciona solo una respuesta para cada una de las 10 preguntas.</p>
+    
+    <form id="test-form"></form>
+
+    <button class="btn-principal" id="btnCalificar" onclick="calificarTest()">Finalizar y Ver Resultados</button>
+    
+    <div id="resultado"></div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
